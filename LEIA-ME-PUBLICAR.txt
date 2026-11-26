@@ -1,39 +1,31 @@
-VANTUIR SILVA — V6 REFINADA | GITHUB PAGES
-26/11/2026
+VANTUIR.SITE — V7 CORRIGIDA — 26 NOV 2026
+===========================================
 
-IDENTIDADE E ESTRUTURA APROVADAS PRESERVADAS
-- Home: 13 marcos cronológicos, imagens próprias, filtros por ano, animações e três vídeos.
-- FAQ: página /faq/ com 36 perguntas e respostas; link apenas no rodapé da home.
-- As imagens enviadas estão otimizadas em WebP e localizadas na pasta assets/.
-- SEO: canonical, Open Graph, sitemap.xml e robots.txt configurados.
-- Crédito no rodapé: Site criado por Wendell Soares (link oficial).
+ARQUIVOS PARA PUBLICAR
+- Suba o CONTEÚDO do ZIP para a RAIZ do repositório GitHub Pages.
+- Mantenha index.html, faq/, assets/, documentos/, robots.txt e sitemap.xml.
+- Domínio oficial: https://vantuir.site/
 
-CORREÇÕES DA V6
-- Vídeo 02 usa EXATAMENTE a fotografia van.jpeg fornecida como capa.
-- Vídeo 03 usa balanço.webp como capa.
-- Vídeo 01 usa a imagem de posse.
-- Dois Reels abrem diretamente no Instagram; não são reproduzidos no site (limitação de incorporação da plataforma).
-- Foi removida a fotografia da van do marco de março/2025, pois a van foi lançada apenas em outubro/2025.
-- O FAQ não diz mais que os vídeos ainda aguardam inclusão.
-- A abertura fotográfica intermediária agora usa uma foto local autorizada do anexo histórico, sem depender de imagem externa.
-- Fotos de outros eventos permanecem distribuídas na linha do tempo e na galeria.
+ATUALIZAÇÕES QUE FORAM CONFERIDAS
+- Degradê laranja/turquesa reaplicado às seções da linha do tempo, legislação e FAQ.
+- Seção 'Leis' com a ARTE ENVIADA '03 leis municipais' + três cartões com links de textos oficiais e PDFs originais.
+- Marco PACE/Hemominas, com foto enviada e valor da emenda de R$ 200 mil, descrito como iniciativa ainda em implantação.
+- WhatsApp flutuante recuperado na home e FAQ: https://wa.me/553135532296.
+  ATENÇÃO: confirme que o número informado realmente recebe mensagens no WhatsApp.
+- Hero original, logos, fotografias, três vídeos e 14 acontecimentos preservados.
+- Links para compartilhar via WhatsApp, Facebook e X, além do botão nativo existente.
+- Imagem social própria assets/compartilhamento-vantuir-1200x630.jpg (1200 x 630).
+- Metadados Open Graph e Twitter Card em HOME e FAQ, com URL absoluta https://vantuir.site/.
+- Sitemap e robots.txt prontos para https://vantuir.site/.
+- FAQ de acesso pelo rodapé da home com 40 perguntas documentadas.
+- Crédito 'Site criado por Wendell Soares' mantido.
 
-PUBLICAÇÃO
-1. Suba TODO o conteúdo desta pasta na raiz do repositório GitHub Pages. Preservar assets/ e faq/.
-2. Se for usar o domínio público https://vantuir.site/, confirme que o repositório está associado a esse domínio no GitHub Pages e no DNS.
-3. A V6 foi provisoriamente configurada para https://vantuir.site/ com canonical, Open Graph, robots e sitemap.
-4. Se o destino final for OUTRO domínio ou URL do GitHub Pages, execute:
-   python configurar_url.py https://URL-DEFINITIVA/
-   O script pode ser executado novamente sem duplicar tags.
-5. Acesse /, /faq/, /robots.txt e /sitemap.xml após publicar. Envie sitemap.xml ao Google Search Console.
-6. Caso use dominio próprio, habilite HTTPS e confira os apontamentos DNS e o CNAME em Settings > Pages.
-7. Se o site estiver em caminho de projeto do GitHub Pages, o robots.txt no projeto não fica na raiz do domínio github.io. O sitemap pode ser enviado pelo Search Console.
+TESTES FINAIS APÓS PUBLICAR
+1. Abra https://vantuir.site/ e https://vantuir.site/faq/.
+2. Abra https://vantuir.site/assets/compartilhamento-vantuir-1200x630.jpg.
+3. Envie https://vantuir.site/ no WhatsApp para conferir a miniatura (caches de redes podem atrasar a atualização).
+4. Teste WhatsApp do gabinete e abertura dos Reels em um celular.
+5. Envie sitemap.xml ao Google Search Console.
+6. Confirme a autorização de uso de fotos e arte.
 
-PENDÊNCIAS PARA ENCERRAR
-[Obrigatório] Confirmar a URL definitiva (vantuir.site ou endereço do GitHub Pages).
-[Obrigatório] Confirmar autorização de divulgação das fotografias, especialmente imagens com terceiros.
-[Obrigatório] Testar que os três vídeos podem ser abertos pelo público (alguns links do Instagram podem exigir login).
-[Opcional] Foto documental da Câmara Itinerante em Santa Rita (março/2025), dos servidores (maio/2025) e da edição de Lavras Novas (agosto/2025), se quiser ilustrar 100% dos 13 marcos.
-[Opcional] Se quiser reproduzir os vídeos 02 e 03 dentro da página sem Instagram, fornecer MP4 autorizado ou versão publicada no YouTube.
-
-Observações editoriais: fotografias são documentais e não devem ser usadas como prova de um evento em uma data diferente. A Van Itinerante foi anunciada em outubro/2025; a Câmara Itinerante já existia antes. Não atribuir à presidência, isoladamente, entregas de outros órgãos.
+NOTA: A imagem de prévia acompanha o LINK quando os robôs das redes acessarem o site publicado. Enviar um arquivo local ou compartilhar antes do deploy não gera a mesma prévia.
