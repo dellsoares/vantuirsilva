@@ -1,0 +1,44 @@
+VANTUIR SILVA — TIMELINE V3 | PRONTO PARA GITHUB PAGES
+26 de novembro de 2026
+
+CONTEÚDO DO PACOTE
+- index.html: página principal V2 atualizada com a logo oficial e crédito.
+- faq/index.html: FAQ autônomo com 36 perguntas e respostas, organizado por tema.
+- assets/vantuir-logo-oficial.webp: logo circular oficial enviada (sem xadrez externo).
+- assets/assinatura-oficial.webp: assinatura horizontal oficial (fundo removido).
+- assets/icone-vantuir.png e icone-vantuir.webp: variantes leves para header/favicon.
+- robots.txt: permite rastreamento; inclui referência para sitemap.
+- sitemap.xml: inclui a home e /faq/.
+- configurar_url.py: opcional, insere URLs canônicas reais e atualiza sitemap e robots.
+
+PUBLICAÇÃO
+1. Envie TODO o conteúdo desta pasta para a raiz do repositório do GitHub Pages,
+   preservando a pasta assets/ e a pasta faq/.
+2. Configure o GitHub Pages na branch que irá publicar, pasta / (root).
+3. O SITE FUNCIONA IMEDIATAMENTE com caminhos relativos. A home ficará na raiz
+   do repositório e o FAQ será acessível em /faq/, vinculado SOMENTE no rodapé.
+4. O domínio final NÃO foi informado. Antes de enviar o sitemap à ferramenta de
+   busca, substitua a URL de exemplo https://SEU-USUARIO.github.io/SEU-REPOSITORIO/ pela URL pública REAL em
+   sitemap.xml e robots.txt. Para inserir também canonical/og:url/og:image,
+   use no terminal (Windows com Python instalado):
+      python configurar_url.py https://SEU-USUARIO.github.io/SEU-REPOSITORIO/
+   Ou faça a configuração manual de canonical e og:url nos dois arquivos HTML.
+5. Se o repositório estiver em um subcaminho do GitHub Pages (user.github.io/repo),
+   o robots.txt do repositório não estará na RAIZ do domínio user.github.io.
+   Isso é limitação do GitHub Pages: o sitemap pode ser enviado diretamente no
+   Google Search Console. Quando houver domínio próprio, robots.txt precisa ficar
+   na raiz de tal domínio.
+6. Depois da publicação, confira /, /faq/, /robots.txt, /sitemap.xml
+   e envie a URL do sitemap ao Google Search Console.
+
+OBSERVAÇÕES IMPORTANTES
+- Não há FAQ no corpo da home, nem em sua navegação principal.
+- A logo original foi tratada apenas para uso digital. Nenhum texto da identidade
+  gráfica foi redesenhado.
+- Fotos externas na linha do tempo pertencem às respectivas fontes: autorização
+  e estabilidade de hospedagem devem ser verificadas antes da publicação final.
+- O FAQ está no HTML e pode ser lido por rastreadores sem JavaScript; a busca
+  opcional apenas facilita localizar perguntas.
+- Google descontinuou a exibição de resultados enriquecidos especiais de FAQ
+  em maio de 2026; a página continua útil para pesquisa orgânica e usuários,
+  mas marcação FAQPage NÃO garante destaque especial, indexação ou ranking.
