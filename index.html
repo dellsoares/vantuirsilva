@@ -53,6 +53,7 @@
 
 /* =====================================================
    V2 · FOTOGRAFIAS E ACERVO AUDIOVISUAL
+   As fotos da Van Itinerante e do painel agora são arquivos locais em assets/.
    Para substituir uma foto, edite o src da tag <img>.
    Para vídeos, edite data-video-id nos cartões de vídeo.
    ===================================================== */
@@ -96,6 +97,9 @@ body.modal-open{overflow:hidden}
 .credit-creator a:hover{color:var(--orange)}
 @media(max-width:700px){.footer-identity img{width:180px;max-height:75px}.footer-identity{width:max-content}.hero-logo{width:95%;height:95%}}
 
+
+/* V4: fotografias fornecidas para a linha do tempo, preservando todo o layout aprovado */
+.event-photo-frame img.photo-votacao{object-fit:contain;background:#132a31}
 </style>
 <script>document.documentElement.classList.add('js');</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","inLanguage":"pt-BR","name":"Vantuir Silva — Linha do tempo da presidência 2025–2026","description":"Retrospectiva de acontecimentos da presidência da Câmara Municipal de Ouro Preto com links de fontes públicas.","about":{"@type":"Person","name":"Vantuir Antônio da Silva","jobTitle":"Vereador"}}</script>
@@ -226,9 +230,9 @@ body.modal-open{overflow:hidden}
          <h3>O voto entra na era digital</h3>
          <p class="event-desc">O plenário passa a contar com painel eletrônico para registrar votos, presenças e resultados em tempo real, ampliando a visibilidade das deliberações.</p>
 <figure class="event-photo " data-lightbox="painel">
-      <button class="event-photo-open" type="button" aria-label="Ampliar fotografia: O plenário ganha um painel digital">
-        <span class="event-photo-frame"><img src="https://medias.itatiaia.com.br/dims4/default/4b7d5a7/2147483647/strip/true/crop/608x342%2B0%2B46/resize/1440x810%21/quality/90/?url=https%3A%2F%2Fk2-prod-radio-itatiaia.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7b%2Fc1%2F9431ccb4400380a1ef3e90c0ad7c%2Fcaptura-de-tela-2025-09-30-100050.png" alt="Painel eletrônico instalado no plenário da Câmara Municipal de Ouro Preto em setembro de 2025" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span class="photo-zoom" aria-hidden="true">↗</span><span class="photo-error">Fotografia indisponível no momento. Veja a publicação de origem.</span></span>
-      </button><figcaption><span>O plenário ganha um painel digital</span><a href="https://www.itatiaia.com.br/ouropreto/camara-municipal-de-ouro-preto-implanta-painel-eletronico-de-votacao" target="_blank" rel="noopener noreferrer">Foto: Rádio Itatiaia ↗</a></figcaption>
+      <button class="event-photo-open" type="button" aria-label="Ampliar fotografia: Painel eletrônico de votação">
+        <span class="event-photo-frame"><img src="assets/painel-eletronico-votacao-camara-ouro-preto.webp" alt="Tela do painel eletrônico de votação da Câmara Municipal de Ouro Preto, com indicação de vereadores presentes, ausentes e licenciados" width="608" height="434" loading="lazy" decoding="async" class="photo-votacao"><span class="photo-zoom" aria-hidden="true">↗</span><span class="photo-error">Fotografia indisponível no momento. Veja a publicação de origem.</span></span>
+      </button><figcaption><span>Painel eletrônico no plenário</span><a href="https://www.itatiaia.com.br/ouropreto/camara-municipal-de-ouro-preto-implanta-painel-eletronico-de-votacao" target="_blank" rel="noopener noreferrer">Notícia relacionada ↗</a></figcaption>
     </figure>
 
          <div class="card-bottom"><span class="event-metric"><svg class="icon " width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-check"/></svg>Painel eletrônico de votação</span>
@@ -244,9 +248,9 @@ body.modal-open{overflow:hidden}
          <h3>A Van Itinerante ganha as estradas</h3>
          <p class="event-desc">A Câmara lança uma unidade móvel para levar a emissão da Carteira Nacional de Identidade a comunidades mais distantes da sede e dos postos fixos.</p>
 <figure class="event-photo " data-lightbox="van">
-      <button class="event-photo-open" type="button" aria-label="Ampliar fotografia: Atendimento em unidade móvel">
-        <span class="event-photo-frame"><img src="https://medias.itatiaia.com.br/dims4/default/26372d7/2147483647/strip/false/crop/570x321%2B0%2B67/resize/1200x675%21/quality/90/?url=https%3A%2F%2Fk2-prod-radio-itatiaia.s3.us-east-1.amazonaws.com%2Fbrightspot%2F01%2Fde%2F0a1dbadb426b8b5eb86b41d17b12%2Fvan-itinerante.PNG" alt="Interior da Van Itinerante durante atendimento para emissão de identidade em Ouro Preto" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span class="photo-zoom" aria-hidden="true">↗</span><span class="photo-error">Fotografia indisponível no momento. Veja a publicação de origem.</span></span>
-      </button><figcaption><span>Atendimento em unidade móvel</span><a href="https://www.itatiaia.com.br/ouropreto/van-itinerante-facilita-emissao-da-carteira-de-identidade-nacional-em-ouro-preto" target="_blank" rel="noopener noreferrer">Foto: Rádio Itatiaia ↗</a></figcaption>
+      <button class="event-photo-open" type="button" aria-label="Ampliar fotografia: Apresentação da Van Itinerante">
+        <span class="event-photo-frame"><img src="assets/van-itinerante-apresentacao-ouro-preto.webp" alt="Grupo de representantes diante da Van Itinerante em uma praça de Ouro Preto, com a unidade móvel e o toldo de atendimento abertos" width="1536" height="1023" loading="lazy" decoding="async"><span class="photo-zoom" aria-hidden="true">↗</span><span class="photo-error">Fotografia indisponível no momento. Veja a publicação de origem.</span></span>
+      </button><figcaption><span>Apresentação da Van Itinerante</span><a href="https://www.itatiaia.com.br/ouropreto/van-itinerante-facilita-emissao-da-carteira-de-identidade-nacional-em-ouro-preto" target="_blank" rel="noopener noreferrer">Notícia relacionada ↗</a></figcaption>
     </figure>
 
          <div class="card-bottom"><span class="event-metric"><svg class="icon " width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-check"/></svg>Identidade mais perto de casa</span>
@@ -351,25 +355,25 @@ body.modal-open{overflow:hidden}
   <div class="media-gallery">
    <article class="gallery-shot gallery-wide reveal">
      <figure class="event-photo gallery-photo" data-lightbox="van">
-      <button class="event-photo-open" type="button" aria-label="Ampliar fotografia: A cidadania chega mais perto">
-        <span class="event-photo-frame"><img src="https://medias.itatiaia.com.br/dims4/default/26372d7/2147483647/strip/false/crop/570x321%2B0%2B67/resize/1200x675%21/quality/90/?url=https%3A%2F%2Fk2-prod-radio-itatiaia.s3.us-east-1.amazonaws.com%2Fbrightspot%2F01%2Fde%2F0a1dbadb426b8b5eb86b41d17b12%2Fvan-itinerante.PNG" alt="Interior da Van Itinerante em Ouro Preto durante atendimento" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span class="photo-zoom" aria-hidden="true">↗</span><span class="photo-error">Fotografia indisponível no momento. Veja a publicação de origem.</span></span>
-      </button><figcaption><span>A cidadania chega mais perto</span><a href="https://www.itatiaia.com.br/ouropreto/van-itinerante-facilita-emissao-da-carteira-de-identidade-nacional-em-ouro-preto" target="_blank" rel="noopener noreferrer">Rádio Itatiaia ↗</a></figcaption>
+      <button class="event-photo-open" type="button" aria-label="Ampliar fotografia: Atendimento dentro da Van Itinerante">
+        <span class="event-photo-frame"><img src="assets/van-itinerante-apresentacao-ouro-preto.webp" alt="Grupo de pessoas reunido ao lado da Van Itinerante da Câmara de Ouro Preto, com toldo estendido" width="1536" height="1023" loading="lazy" decoding="async"><span class="photo-zoom" aria-hidden="true">↗</span><span class="photo-error">Fotografia indisponível no momento. Veja a publicação de origem.</span></span>
+      </button><figcaption><span>A Van Itinerante apresentada à população</span><a href="https://www.itatiaia.com.br/ouropreto/van-itinerante-facilita-emissao-da-carteira-de-identidade-nacional-em-ouro-preto" target="_blank" rel="noopener noreferrer">Notícia relacionada ↗</a></figcaption>
     </figure>
      <span class="gallery-index">01 / AÇÃO</span></article>
    <article class="gallery-shot reveal">
      <figure class="event-photo gallery-photo" data-lightbox="painel">
       <button class="event-photo-open" type="button" aria-label="Ampliar fotografia: O registro de cada voto">
-        <span class="event-photo-frame"><img src="https://medias.itatiaia.com.br/dims4/default/4b7d5a7/2147483647/strip/true/crop/608x342%2B0%2B46/resize/1440x810%21/quality/90/?url=https%3A%2F%2Fk2-prod-radio-itatiaia.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7b%2Fc1%2F9431ccb4400380a1ef3e90c0ad7c%2Fcaptura-de-tela-2025-09-30-100050.png" alt="Painel eletrônico de presenças e votação do Legislativo de Ouro Preto" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span class="photo-zoom" aria-hidden="true">↗</span><span class="photo-error">Fotografia indisponível no momento. Veja a publicação de origem.</span></span>
-      </button><figcaption><span>O registro de cada voto</span><a href="https://www.itatiaia.com.br/ouropreto/camara-municipal-de-ouro-preto-implanta-painel-eletronico-de-votacao" target="_blank" rel="noopener noreferrer">Rádio Itatiaia ↗</a></figcaption>
+        <span class="event-photo-frame"><img src="assets/painel-eletronico-votacao-camara-ouro-preto.webp" alt="Imagem da tela do painel eletrônico de presenças e votação no plenário da Câmara Municipal de Ouro Preto" width="608" height="434" loading="lazy" decoding="async" class="photo-votacao"><span class="photo-zoom" aria-hidden="true">↗</span><span class="photo-error">Fotografia indisponível no momento. Veja a publicação de origem.</span></span>
+      </button><figcaption><span>O registro eletrônico da presença</span><a href="https://www.itatiaia.com.br/ouropreto/camara-municipal-de-ouro-preto-implanta-painel-eletronico-de-votacao" target="_blank" rel="noopener noreferrer">Notícia relacionada ↗</a></figcaption>
     </figure>
      <span class="gallery-index">02 / MODERNIZAÇÃO</span></article>
    <article class="gallery-shot reveal">
-     <figure class="event-photo gallery-photo" data-lightbox="sede">
-      <button class="event-photo-open" type="button" aria-label="Ampliar fotografia: A Casa do Povo">
-        <span class="event-photo-frame"><img src="https://cmop.mg.gov.br/wp-content/uploads/2022/04/Camara-de-Ouro-Preto.jpg" alt="Fachada da Câmara Municipal de Ouro Preto" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span class="photo-zoom" aria-hidden="true">↗</span><span class="photo-error">Fotografia indisponível no momento. Veja a publicação de origem.</span></span>
-      </button><figcaption><span>A Casa do Povo</span><a href="https://cmop.mg.gov.br/" target="_blank" rel="noopener noreferrer">Câmara Municipal ↗</a></figcaption>
+     <figure class="event-photo gallery-photo" data-lightbox="van-apresentacao">
+      <button class="event-photo-open" type="button" aria-label="Ampliar fotografia: Apresentação da Van Itinerante">
+        <span class="event-photo-frame"><img src="assets/van-itinerante-atendimento-identidade-ouro-preto.webp" alt="Interior de uma unidade móvel, com pessoa sendo atendida junto ao equipamento de trabalho para emissão de identidade" width="570" height="389" loading="lazy" decoding="async"><span class="photo-zoom" aria-hidden="true">↗</span><span class="photo-error">Fotografia indisponível no momento. Veja a publicação de origem.</span></span>
+      </button><figcaption><span>Atendimento dentro da unidade móvel</span><a href="https://cmop.mg.gov.br/camara-municipal-de-ouro-preto-lanca-a-van-itinerante-para-fazer-carteiras-de-identidade-em-locais-mais-distantes-da-sede/" target="_blank" rel="noopener noreferrer">Notícia relacionada ↗</a></figcaption>
     </figure>
-     <span class="gallery-index">03 / INSTITUIÇÃO</span></article>
+     <span class="gallery-index">03 / ATENDIMENTO</span></article>
   </div>
  </div>
 </section>
@@ -393,7 +397,7 @@ body.modal-open{overflow:hidden}
 <p class="closing-note">A retrospectiva destaca acontecimentos noticiados, sem atribuir a uma única pessoa todas as ações realizadas. Projetos em andamento e expectativas são identificados como tais. Para conferir os fatos e seus contextos, utilize o link “Ver notícia” de cada marco.</p></div></section>
 </main>
 <footer class="footer" id="fontes"><div class="container"><div class="footer-top"><div class="footer-brand footer-identity"><img src="assets/assinatura-oficial.webp" width="253" height="115" loading="lazy" alt="Vereador Vantuir — Trabalho e Compromisso"></div><nav class="footer-links" aria-label="Links de fontes"><a href="https://cmop.mg.gov.br/" target="_blank" rel="noopener noreferrer">Câmara Municipal</a><a href="https://www.itatiaia.com.br/ouropreto/" target="_blank" rel="noopener noreferrer">Itatiaia Ouro Preto</a><a href="https://maisminas.com.br/" target="_blank" rel="noopener noreferrer">Mais Minas</a>
-       <a href="faq/">Perguntas frequentes</a><a href="#inicio">Voltar ao início ↑</a></nav></div><div class="footer-bottom"><p>Retrospectiva editorial · Presidência da Câmara de Ouro Preto · Biênio 2025–2026</p><p>Fontes públicas consultadas até 26 de novembro de 2026. Fotografias com indicação de origem; confirme autorização de uso antes da publicação.</p>
+       <a href="faq/">Perguntas frequentes</a><a href="#inicio">Voltar ao início ↑</a></nav></div><div class="footer-bottom"><p>Retrospectiva editorial · Presidência da Câmara de Ouro Preto · Biênio 2025–2026</p><p>Fontes públicas consultadas até 26 de novembro de 2026. Imagens recebidas para este projeto; confirme os direitos de uso antes da publicação.</p>
       <p class="credit-creator">Site criado por <a href="https://wendellsoares.jor.br/" target="_blank" rel="noopener noreferrer">Wendell Soares</a>.</p></div></div></footer>
 <button class="back-to-top" type="button" id="backTop" aria-label="Voltar ao topo"><svg class="icon " width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-arrow"/></svg></button>
 <div class="lightbox" id="photoLightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxCaption" hidden>

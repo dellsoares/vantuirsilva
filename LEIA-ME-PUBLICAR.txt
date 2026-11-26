@@ -1,4 +1,4 @@
-VANTUIR SILVA — TIMELINE V3 | PRONTO PARA GITHUB PAGES
+VANTUIR SILVA — TIMELINE V4 | PRONTO PARA GITHUB PAGES
 26 de novembro de 2026
 
 CONTEÚDO DO PACOTE
@@ -35,10 +35,21 @@ OBSERVAÇÕES IMPORTANTES
 - Não há FAQ no corpo da home, nem em sua navegação principal.
 - A logo original foi tratada apenas para uso digital. Nenhum texto da identidade
   gráfica foi redesenhado.
-- Fotos externas na linha do tempo pertencem às respectivas fontes: autorização
-  e estabilidade de hospedagem devem ser verificadas antes da publicação final.
+- As três novas fotografias foram fornecidas para inclusão nesta versão; confirme
+  que há autorização de publicação e de uso público. Outras fotos externas
+  existentes permanecem como na V3, com os mesmos cuidados de direitos autorais.
 - O FAQ está no HTML e pode ser lido por rastreadores sem JavaScript; a busca
   opcional apenas facilita localizar perguntas.
 - Google descontinuou a exibição de resultados enriquecidos especiais de FAQ
   em maio de 2026; a página continua útil para pesquisa orgânica e usuários,
   mas marcação FAQPage NÃO garante destaque especial, indexação ou ranking.
+
+FOTOGRAFIAS ADICIONADAS NA V4
+- assets/van-itinerante-apresentacao-ouro-preto.webp: apresentação da Van Itinerante
+  (cartão de outubro/2025 e galeria)
+- assets/van-itinerante-atendimento-identidade-ouro-preto.webp: atendimento
+  no interior da unidade móvel (galeria)
+- assets/painel-eletronico-votacao-camara-ouro-preto.webp: tela do painel
+  (cartão de setembro/2025 e galeria)
+As imagens são hospedadas localmente pelo seu GitHub Pages e não dependem de
+links externos. O FAQ, o sitemap, o robots.txt e a identidade da V3 permanecem.
