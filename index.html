@@ -100,6 +100,14 @@ body.modal-open{overflow:hidden}
 
 /* V4: fotografias fornecidas para a linha do tempo, preservando todo o layout aprovado */
 .event-photo-frame img.photo-votacao{object-fit:contain;background:#132a31}
+
+/* V6: contato direto com o Gabinete do Povo — discreto durante a rolagem */
+.whatsapp-gabinete{position:fixed;right:24px;bottom:88px;z-index:51;width:58px;height:58px;display:grid;place-items:center;border-radius:50%;background:#119DA4;color:#fff;border:2px solid rgba(255,255,255,.94);box-shadow:0 10px 28px rgba(7,73,79,.30);opacity:1;visibility:visible;transform:translateY(0) scale(1);transition:opacity .24s ease,transform .24s ease,visibility .24s;will-change:opacity,transform}
+.whatsapp-gabinete svg{width:30px;height:30px;display:block;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.65}
+.whatsapp-gabinete:hover{background:#087f86;box-shadow:0 13px 32px rgba(7,73,79,.40);transform:translateY(-3px)}
+.whatsapp-gabinete.is-scrolling,.menu-open .whatsapp-gabinete{opacity:0;visibility:hidden;pointer-events:none;transform:translateY(12px) scale(.86)}
+@media(max-width:700px){.whatsapp-gabinete{right:18px;bottom:83px;width:54px;height:54px}.whatsapp-gabinete svg{width:28px;height:28px}}
+@media(prefers-reduced-motion:reduce){.whatsapp-gabinete{transition:none}}
 </style>
 <script>document.documentElement.classList.add('js');</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","inLanguage":"pt-BR","name":"Vantuir Silva — Linha do tempo da presidência 2025–2026","description":"Retrospectiva de acontecimentos da presidência da Câmara Municipal de Ouro Preto com links de fontes públicas.","about":{"@type":"Person","name":"Vantuir Antônio da Silva","jobTitle":"Vereador"}}</script>
@@ -366,6 +374,9 @@ body.modal-open{overflow:hidden}
 <footer class="footer" id="fontes"><div class="container"><div class="footer-top"><div class="footer-brand footer-identity"><img alt="Vereador Vantuir — Trabalho e Compromisso" height="115" loading="lazy" src="assets/assinatura-oficial.webp" width="253"/></div><nav aria-label="Links de fontes" class="footer-links"><a href="https://cmop.mg.gov.br/" rel="noopener noreferrer" target="_blank">Câmara Municipal</a><a href="https://www.itatiaia.com.br/ouropreto/" rel="noopener noreferrer" target="_blank">Itatiaia Ouro Preto</a><a href="https://maisminas.com.br/" rel="noopener noreferrer" target="_blank">Mais Minas</a>
 <a href="faq/">Perguntas frequentes</a><a href="#inicio">Voltar ao início ↑</a></nav></div><div class="footer-bottom"><p>Retrospectiva editorial · Presidência da Câmara de Ouro Preto · Biênio 2025–2026</p><p>Fontes públicas consultadas até 26 de novembro de 2026. Imagens recebidas para este projeto; confirme os direitos de uso antes da publicação.</p>
 <p class="credit-creator">Site criado por <a href="https://wendellsoares.jor.br/" rel="noopener noreferrer" target="_blank">Wendell Soares</a>.</p></div></div></footer>
+<a class="whatsapp-gabinete" id="whatsappGabinete" href="https://wa.me/553135532296" target="_blank" rel="noopener noreferrer" title="WhatsApp do Gabinete do Povo" aria-label="Conversar diretamente com a equipe do Gabinete do Povo pelo WhatsApp: (31) 3553-2296">
+<svg viewBox="0 0 24 24" role="img" aria-hidden="true" focusable="false"><path d="M20.35 11.35a8.35 8.35 0 0 1-12.42 7.27L3 20l1.41-4.69A8.35 8.35 0 1 1 20.35 11.35Z"/><path d="M8.25 7.65c-.26-.44-.56-.49-.88-.38-.4.13-.94.81-.97 1.51-.06 1.39.92 3.11 2.49 4.65 1.68 1.66 3.46 2.41 4.91 2.45.75.02 1.53-.37 1.86-.93.2-.35.2-.68.16-.82-.04-.15-.27-.26-.56-.4l-1.65-.81c-.24-.11-.42-.13-.59.13l-.74.92c-.14.19-.31.2-.54.08-.88-.44-2.26-1.7-2.69-2.58-.11-.24-.01-.37.14-.52.17-.16.34-.37.46-.57.15-.24.15-.44.04-.65l-.8-1.64Z"/></svg>
+</a>
 <button aria-label="Voltar ao topo" class="back-to-top" id="backTop" type="button"><svg aria-hidden="true" class="icon" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="20"><use href="#i-arrow"></use></svg></button>
 <div aria-labelledby="lightboxCaption" aria-modal="true" class="lightbox" hidden="" id="photoLightbox" role="dialog">
 <button aria-label="Fechar foto" class="modal-close" data-close-modal="true" type="button">×</button>
@@ -398,6 +409,14 @@ body.modal-open{overflow:hidden}
     tick=false;
   };
   addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(updateScroll)}},{passive:true});
+  // O contato aparece somente quando a pagina estiver sem movimento.
+  const whatsappGabinete=document.getElementById('whatsappGabinete');
+  let whatsappScrollTimer;
+  addEventListener('scroll',()=>{
+    whatsappGabinete.classList.add('is-scrolling');
+    clearTimeout(whatsappScrollTimer);
+    whatsappScrollTimer=setTimeout(()=>whatsappGabinete.classList.remove('is-scrolling'),360);
+  },{passive:true});
   addEventListener('resize',updateScroll,{passive:true});updateScroll();
   const count=document.getElementById('resultCount');
   function setFilter(filter){
