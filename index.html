@@ -15,7 +15,6 @@
 <meta content="Wendell Soares" name="author"/>
 <meta content="telephone=no" name="format-detection"/>
 <meta content="Vantuir Silva — Linha do Tempo" property="og:site_name"/>
-
 <meta content="summary_large_image" name="twitter:card"/>
 <meta content="Vantuir Silva | Linha do tempo da presidência em Ouro Preto" name="twitter:title"/>
 <meta content="Linha do tempo da presidência da Câmara de Ouro Preto e leis de autoria de Vantuir Silva, com documentos e fontes oficiais." name="twitter:description"/>
@@ -171,16 +170,16 @@ body{background:#fff0df}
 @media(max-width:780px){.legislacao-grid{grid-template-columns:1fr}.legislacao-grid>.lei-card:last-child{grid-column:auto}.legislacao-heading{align-items:flex-start}.legislacao-numeros{display:none}.legislacao-section{padding:78px 0}.lei-card{padding:24px}.timeline-section{background:linear-gradient(168deg,#fff0da 0%,#ffca93 48%,#ffa66b 100%)}}
 @media(prefers-reduced-motion:reduce){.timeline-section:before,.legislacao-section:before{animation:none!important}}
 
-/* V7 revisada: gráfico oficial de três leis e links de compartilhamento. */
-.legislacao-arte{margin:0 auto 38px;width:min(100%,440px);text-align:center}
-.legislacao-arte img{display:block;width:100%;height:auto;border-radius:19px;box-shadow:0 23px 60px rgba(57,28,7,.20);border:4px solid rgba(255,255,255,.58)}
-.legislacao-arte figcaption{font-size:11px;line-height:1.6;margin:10px auto 0;max-width:390px;color:#374047}
+/* V9: banner horizontal 16:9 aprovado, com largura responsiva. */
+.legislacao-arte{margin:0 auto 38px;width:100%;max-width:1100px;text-align:center}
+.legislacao-arte img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;border-radius:19px;box-shadow:0 16px 44px rgba(57,28,7,.13);border:1px solid rgba(255,255,255,.62)}
+.legislacao-arte figcaption{font-size:12px;line-height:1.6;margin:11px auto 0;max-width:750px;color:#374047}
 .redes-compartilhar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 20px;padding:15px 0 22px;border-bottom:1px solid rgba(255,255,255,.12)}
 .redes-compartilhar>span{color:#bdd2d8;font-size:12px;font-weight:700;margin-right:7px}
 .redes-compartilhar a,.redes-compartilhar button{appearance:none;background:#142b35;border:1px solid #466673;border-radius:10px;color:#fff;padding:9px 13px;font:700 12px var(--font-body);cursor:pointer;text-decoration:none;transition:background .2s,transform .2s}
 .redes-compartilhar a:hover,.redes-compartilhar button:hover{background:#0b7880;transform:translateY(-2px)}
 .redes-compartilhar :focus-visible{outline:3px solid var(--orange);outline-offset:3px}
-@media(max-width:780px){.legislacao-arte{width:min(100%,330px)}.redes-compartilhar{gap:8px}.redes-compartilhar>span{flex-basis:100%}}
+@media(max-width:780px){.legislacao-arte{width:100%;margin-bottom:30px}.legislacao-arte img{border-radius:12px}.redes-compartilhar{gap:8px}.redes-compartilhar>span{flex-basis:100%}}
 </style>
 <script>document.documentElement.classList.add('js');</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","inLanguage":"pt-BR","name":"Vantuir Silva — Linha do tempo da presidência 2025–2026","description":"Retrospectiva de acontecimentos da presidência da Câmara Municipal de Ouro Preto com links de fontes públicas.","about":{"@type":"Person","name":"Vantuir Antônio da Silva","jobTitle":"Vereador"},"url":"https://vantuir.site/","hasPart":[{"@type":"CreativeWork","name":"Lei Municipal nº 1.535/2025","url":"https://www.ouropreto.mg.gov.br/transparencia/diario-publicacoes/3656"},{"@type":"CreativeWork","name":"Lei Municipal nº 1.546/2025","url":"https://www.ouropreto.mg.gov.br/transparencia/diario-publicacoes/3670"},{"@type":"CreativeWork","name":"Lei Municipal nº 1.675/2026","url":"https://www.ouropreto.mg.gov.br/transparencia/diario-publicacoes/4039"}]}</script>
@@ -448,10 +447,10 @@ body{background:#fff0df}
 <div>
 <span class="section-kicker ink-teal">Atuação legislativa documentada</span>
 <h2 id="leisTitle">Da proposta à <em>lei municipal.</em></h2>
-<p>Além dos acontecimentos da presidência, três propostas de autoria do vereador Vantuir Silva se transformaram em leis. Consulte o conteúdo original, a situação jurídica e os atos publicados.</p>
+<p>Três propostas de autoria de Vantuir se tornaram leis municipais. Abaixo, consulte o contexto de cada uma, os projetos originais e os textos publicados.</p>
 </div>
 <div aria-label="Três leis publicadas" class="legislacao-numeros"><strong>03</strong><span>leis com<br/>fontes oficiais</span></div>
-</div><figure class="legislacao-arte reveal"><img alt="Infográfico de Vantuir Silva apresentando três leis municipais de sua autoria: exames do SUS com pedido médico particular, regras de bebidas e recursos públicos e meia-entrada para professores da educação básica" decoding="async" height="1402" loading="lazy" src="assets/03-leis-municipais-vantuir.webp" width="1122"/><figcaption>Arte informativa enviada para o projeto. Os textos oficiais e projetos originais estão disponíveis logo abaixo.</figcaption></figure>
+</div><figure class="legislacao-arte reveal"><img alt="Arte horizontal minimalista apresentando três leis municipais de autoria de Vantuir: Lei nº 1.535/2025, Lei nº 1.546/2025 e Lei nº 1.675/2026" decoding="async" height="941" loading="lazy" src="assets/03-leis-municipais-vantuir.webp" width="1672"/><figcaption>Os detalhes e documentos de cada lei estão disponíveis nos cartões abaixo.</figcaption></figure>
 <div class="legislacao-grid">
 <article class="lei-card reveal" id="lei-sus">
 <div class="lei-head"><span class="lei-date"><time datetime="2025-03-17">17 MAR 2025</time></span><span class="lei-num">01 / 03</span></div>
